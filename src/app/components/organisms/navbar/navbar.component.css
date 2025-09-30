@@ -1,0 +1,128 @@
+.navbar {
+  background-color: #27ae60;
+  color: white;
+  padding: 1rem 2rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Links default (desktop) */
+.links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Container for notification icon and badge */
+.notify {
+  position: relative;      /* critical for absolute positioning of badge */
+  display: inline-block;   /* ensures proper sizing */
+}
+
+/* Notification icon */
+.notification-btn {
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  border: 2px solid white;
+  border-radius: 50%;
+  padding: 2px;
+  display: block;
+}
+
+/* Badge on top-right corner */
+.badge {
+  position: absolute;
+  top: -6px;        /* adjust as needed */
+  right: -6px;      /* adjust as needed */
+  background: red;
+  color: white;
+  border-radius: 50%;
+  padding: 0 6px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  line-height: 20px;
+  text-align: center;
+  min-width: 20px;   /* ensures a circle for 1-digit numbers */
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hover effect for icon */
+.notification-btn:hover {
+  transform: scale(1.2);
+  border-color: white;
+}
+
+
+
+.logo img {
+  height: 60px;
+  width: auto;
+  max-width: 150px;
+  transition: all 0.3s ease;
+}
+
+/* Hamburger button (hidden on desktop) */
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  /* Hide links by default */
+  .links {
+    display: none;
+    flex-direction: column;
+    background: #27ae60;
+    position: absolute;
+    top: 60px; /* height of navbar */
+    right: 0;
+    width: 200px;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  /* Show links when menu is open */
+  .links.active {
+    display: flex;
+  }
+
+  /* Show hamburger only on mobile */
+  .hamburger {
+    display: block;
+  }
+
+  .logo img {
+    height: 50px;
+  }
+}

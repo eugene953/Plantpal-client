@@ -1,0 +1,142 @@
+/* Hero Section */
+.hero {
+  background-color: #ffffff;
+  padding: 6rem 1rem; /* default padding for normal large screens */
+  min-height: 100vh; /* ensure hero fills full viewport height */
+  display: flex;
+  align-items: center;
+}
+
+/* Container */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: nowrap;
+  gap: 4rem; /* gap between text and image */
+}
+
+/* Hero Text */
+.hero-text {
+  flex: 1;
+  min-width: 320px;
+  max-width: 600px;
+  text-align: left;
+  padding-right: 1.5rem;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  color: #1f7a3e;
+  margin-bottom: 2rem;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.hero-text p,
+.hero-text .subtitle {
+  font-size: 1.25rem;
+  color: #3d3d3d;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  max-width: 560px;
+  word-wrap: break-word;
+}
+
+/* Call to Action Button */
+.cta-btn {
+  background-color: #27ae60;
+  color: #ffffff;
+  padding: 0.85rem 2rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.cta-btn:hover {
+  background-color: #1f7a3e;
+  transform: translateY(-3px);
+}
+
+/* Hero Image */
+.hero-image {
+  flex: 1;
+  min-width: 280px;
+  max-width: 400px;
+  text-align: right;
+  margin-left: auto;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.hero-image img:hover {
+  transform: scale(1.05);
+}
+
+/* ---------- Responsive Styles ---------- */
+@media (min-width: 1200px) {
+  /* Extra-large screens */
+  .hero {
+    min-height: 120vh; /* make hero taller on very large screens */
+    padding: 8rem 2rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .container {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .hero-text {
+    text-align: center;
+    margin-bottom: 2rem;
+    max-width: 100%;
+    padding-right: 0;
+  }
+
+  .hero-text h1 {
+    font-size: 2.25rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-text p,
+  .hero-text .subtitle {
+    font-size: 1.1rem;
+  }
+
+  .hero-image {
+    display: none; /* Hide image on tablets */
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 3rem 1rem; /* Less padding on small mobiles */
+    min-height: auto; /* height determined by content */
+  }
+
+  .hero-text h1 {
+    font-size: 1.75rem;
+  }
+
+  .hero-text p,
+  .hero-text .subtitle {
+    font-size: 1rem;
+  }
+
+  .cta-btn {
+    width: 100%;
+    padding: 0.75rem 1rem;
+  }
+}

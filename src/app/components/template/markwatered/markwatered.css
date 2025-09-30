@@ -1,0 +1,108 @@
+/* Watering form inside modal */
+.water-form {
+  background-color: #fff;
+  padding: 1.5rem 1.8rem; /* slightly more padding for breathing room */
+  border-radius: 0.6rem;
+  box-shadow: none; /* no extra shadow inside modal */
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem; /* more space between fields */
+  box-sizing: border-box;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+.form-group label {
+  margin-bottom: 0.6rem; /* more space below labels */
+  font-weight: 600;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 0.65rem 1rem; /* bigger padding inside inputs */
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  width: 100%;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #27ae60;
+  outline: none;
+  box-shadow: 0 0 5px rgba(39, 174, 96, 0.3);
+}
+
+/* Add spacing for modal title */
+.modal-title {
+  margin-top: 0;
+  margin-bottom: 1.2rem; /* space below the title */
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1f7a3e;
+  text-align: center;
+}
+
+/* Buttons inside modal */
+.action-btn {
+  padding: 0.7rem 1.3rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #27ae60;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+  background-color: #1f7a3e;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.action-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Modal actions spacing */
+.modal-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+/* Cancel button style */
+.action-btn.cancel {
+  background-color: #ccc;
+  color: #333;
+}
+
+.action-btn.cancel:hover {
+  background-color: #999;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .water-form {
+    padding: 1rem 1.2rem;
+    gap: 1rem;
+  }
+
+  .modal-title {
+    font-size: 1.2rem;
+  }
+}

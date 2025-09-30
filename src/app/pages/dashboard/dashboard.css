@@ -1,0 +1,47 @@
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+/* Main content wrapper (desktop view) */
+.dashboard-content {
+  flex: 1;
+  margin-left: 50px;   
+  padding: 2rem;
+  overflow-y: auto;
+  height: calc(100vh - 5rem); /* full viewport minus navbar */
+  margin-top: 5rem;     /* align with sidebar top */
+  box-sizing: border-box;
+}
+
+/* ---------- Responsive Design ---------- */
+
+/* Tablets (<= 1024px) */
+@media (max-width: 1024px) {
+  .dashboard-content {
+    margin-left: 200px; /* shrink sidebar a bit */
+    padding: 1.5rem;
+  }
+}
+
+/* Mobile (<= 768px) */
+@media (max-width: 768px) {
+  .dashboard-container {
+    flex-direction: column; /* stack sidebar on top */
+  }
+
+  .dashboard-content {
+    margin-left: 0;  /* remove left margin */
+    margin-top: 0;   /* no need extra offset */
+    padding: 1rem;
+    height: auto;    /* content determines height */
+  }
+}
+
+/* Small mobile (<= 480px) */
+@media (max-width: 480px) {
+  .dashboard-content {
+    padding: 0.75rem; /* tighter spacing */
+  }
+}

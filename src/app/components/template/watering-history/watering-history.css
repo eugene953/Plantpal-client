@@ -1,0 +1,88 @@
+.watering-container {
+ 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Title + Subtitle */
+.watering-container h1 {
+  font-size: 2rem;
+  color: #1f7a3e;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.watering-container .subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+/* Table styles */
+.watering-table-section {
+  overflow-x: auto;
+}
+
+.watering-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 0.6rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.watering-table th, 
+.watering-table td {
+  text-align: left;
+  padding: 1rem;
+}
+
+.watering-table th {
+  background-color: #27ae60;
+  color: white;
+  font-weight: 600;
+}
+
+.watering-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.watering-table td {
+  color: #333;
+  font-weight: 500;
+}
+
+/* Status badges */
+td.completed {
+  color: #1f7a3e;
+  font-weight: 600;
+}
+
+td.pending {
+  color: #e67e22;
+  font-weight: 600;
+}
+
+/* Hover effect */
+.watering-table tr:hover {
+  background-color: #eafaf1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .watering-container {
+    padding: 1rem;
+  }
+
+  .watering-table th, .watering-table td {
+    padding: 0.75rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .watering-table th, .watering-table td {
+    padding: 0.5rem;
+    font-size: 0.85rem;
+  }
+}

@@ -1,0 +1,153 @@
+.overview-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  flex: 1; 
+}
+
+/* Title + subtitle */
+.overview-container h1 {
+  font-size: 2rem;
+  color: #1f7a3e;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+/* Section titles */
+.quick-actions h2,
+.filters h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+/* Quick Actions grid */
+.actions-grid {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.action-btn {
+  flex: 1;
+  min-width: 180px;
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: 0.6rem;
+  background-color: #eafaf1;
+  color: #1f7a3e;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.action-btn.primary {
+  background-color: #27ae60;
+  color: white;
+}
+
+.action-btn:hover {
+  background-color: #1f7a3e;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Filters */
+.filter-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.filter {
+  padding: 0.5rem 1rem;
+  border: 1px solid #27ae60;
+  border-radius: 2rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #27ae60;
+  background-color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter:hover {
+  background-color: #27ae60;
+  color: white;
+}
+
+.filter.active {
+  background-color: #27ae60;
+  color: white;
+  font-weight: 600;
+}
+
+/* --------- Responsive Design --------- */
+
+/* Tablets (<= 1024px) */
+@media (max-width: 1024px) {
+  .overview-container {
+    padding: 1.5rem;
+  }
+  .overview-container h1 {
+    font-size: 1.75rem;
+  }
+  .action-btn {
+    min-width: 150px;
+  }
+}
+
+/* Mobile (<= 768px) */
+@media (max-width: 768px) {
+  .overview-container {
+    padding: 1rem;
+  }
+
+  .actions-grid {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .action-btn {
+    width: 100%;
+  }
+
+  .filter-tags {
+    gap: 0.5rem;
+  }
+}
+
+/* Small mobile (<= 480px) */
+@media (max-width: 480px) {
+  .overview-container {
+    padding: 0.75rem;
+  }
+
+  .overview-container h1 {
+    font-size: 1.5rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .action-btn {
+    font-size: 0.9rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .filter {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.75rem;
+  }
+}

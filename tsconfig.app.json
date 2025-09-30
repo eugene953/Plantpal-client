@@ -8,7 +8,7 @@
   },
   "include": [
     "src/**/*.ts"
-  ],
+, "src/app/service/signup.service.ts"  ],
   "exclude": [
     "src/**/*.spec.ts"
   ]

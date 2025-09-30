@@ -1,0 +1,20 @@
+input {
+  padding: 0.75rem 1rem;        /* Slightly larger padding for better touch targets */
+  border: 1px solid #ccc;       /* Neutral border */
+  border-radius: 0.5rem;        /* Smooth corners */
+  outline: none;                
+  width: 100%;                  
+  font-size: 1rem;              
+  transition: all 0.2s ease-in-out; /* Smooth transitions */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+input:focus {
+  border-color: #27ae60;        /* Green highlight */
+  box-shadow: 0 0 0 3px rgba(39, 174, 96, 0.2); /* Focus ring */
+}
+
+input::placeholder {
+  color: #999;                  /* Subtle placeholder color */
+  font-style: italic;
+}
